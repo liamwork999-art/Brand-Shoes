@@ -29,6 +29,22 @@ Each section uses its own visual identity and a call-to-action button to make th
 - 🌈 Color-coded sections
 - 📱 Clean and centered layout
 - ✨ Stylish typography and spacing
+- 🧠 Clear visual hierarchy for a modern landing page feel
+
+## 🖼️ Screenshot
+
+![Brand Shoe Preview](screenshot.png)
+
+## 📌 Project Overview
+
+This project was created as a styling practice exercise focused on building a modern landing page with visually distinct brand sections. It highlights how layout, spacing, and color can shape a strong first impression.
+
+## 🧠 What I learned
+
+- how to structure content into clean, reusable cards
+- how to use typography and spacing to improve readability
+- how to create visual contrast with color and borders
+- how to build a polished landing page layout with simple HTML and CSS
 
 ## ▶️ How to run
 
