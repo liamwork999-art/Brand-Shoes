@@ -6,7 +6,7 @@
 }
 
 body {
-  font-family: 'Roboto', sans-serif;
+  font-family: "Roboto", sans-serif;
   background-color: #d9e2e8;
 }
 
@@ -80,17 +80,17 @@ body {
 /* Background-images */
 
 .card-sporty {
-  background: #fff url('./images/sporty.png') no-repeat;
+  background: #fff url("./images/sporty.png") no-repeat;
   background-size: 200px;
   background-position: right;
 }
 .card-casual {
-  background: #fff url('./images/casual.png') no-repeat;
+  background: #fff url("./images/casual.png") no-repeat;
   background-size: 200px;
   background-position: right;
 }
 .card-formal {
-  background: #fff url('./images/formal.png') no-repeat;
+  background: #fff url("./images/formal.png") no-repeat;
   background-size: 200px;
   background-position: right;
 }
